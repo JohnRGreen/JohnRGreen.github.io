@@ -23,6 +23,13 @@ minimal_mistakes_skin: "sunrise"
 # Force rebuild: 2025-01-27-v1  # <- Add this line
 search: true
 
+# GoatCounter analytics.
+# The theme loads analytics only in production builds, including GitHub Pages.
+analytics:
+  provider: "custom"
+  goatcounter:
+    code: "johngreenecon" # Account name from https://ACCOUNT-NAME.goatcounter.com
+
 # Build settings
 markdown: kramdown
 remote_theme: mmistakes/minimal-mistakes
